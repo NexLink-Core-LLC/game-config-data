@@ -237,3 +237,39 @@ settings:
     helpText: Maximum distance (game units) that group leader communications/markers
       are shared. Increase to allow farther coordination.
     section: "[/Script/PathOfTitans.IGameMode]"
+  -
+    subheader: "Grouping Rules"
+    property: bAllowFriendlyCarry=
+    label: Allow Friendly Carry
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows players to pick up and carry group members."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Grapple"
+    property: bServerAllowGrapple=
+    label: Allow Grapple
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Allows creatures that can grapple to latch onto other players."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Grapple"
+    property: bServerAllowFriendlyGrapple=
+    label: Allow Friendly Grapple
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Allows grappling of group members."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Grapple"
+    property: bServerAllowDinoAIGrapple=
+    label: Allow AI Creature Grapple
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Allows players to grapple AI creatures."
+    section: "[/Script/PathOfTitans.IGameSession]"

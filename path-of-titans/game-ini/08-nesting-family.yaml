@@ -523,3 +523,55 @@ settings:
     default: true
     helpText: "When enabled (default), nest-related quests are available to players. Disable to turn off all nest quests server-wide."
     section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: ""
+    property: bFemaleOnlyNestBuilding=
+    label: Female-Only Nest Building
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Only female characters can build nests."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: ""
+    property: bNestBuffRequiresEgg=
+    label: Nest Buff Requires Egg
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "The nest's buff only applies while the nest has at least one egg."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: ""
+    property: NestAcceptedInvitationExpiryTime=
+    label: Accepted Invitation Expiry Time
+    type: number
+    min: 0
+    max: 300
+    step: 1
+    repeatable: false
+    default: 300
+    helpText: "The number of seconds until an accepted nest invitation stops working."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Moveable Nests"
+    property: bMoveableNests=
+    label: Moveable Nests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows nest owners to move their nest to a new location."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Moveable Nests"
+    property: MoveableNestCooldown=
+    label: Move Nest Cooldown
+    type: number
+    min: 1
+    max: 86400
+    step: 1
+    repeatable: false
+    default: 86400
+    helpText: "Time (in seconds) a player must wait between moves of their nest. The default 86400 is 24 hours."
+    section: "[/Script/PathOfTitans.IGameSession]"
+    dependsOn: bMoveableNests=

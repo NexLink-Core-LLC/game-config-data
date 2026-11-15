@@ -147,3 +147,39 @@ settings:
       characters from logging back in right away. Characters that are further
       away are unaffected by the login timer.
     section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Trample"
+    property: bEnableTrampleDamage=
+    label: Enable Trample Damage
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Large creatures can damage smaller ones by walking over them."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Trample"
+    property: bEnableTrampleCharacterHitDamage=
+    label: Trample Character Hit Damage
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Trample damage also applies when a large creature runs into a smaller one, not only when it steps on it."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Trample"
+    property: bTrampleDamageTriggersCombatTimer=
+    label: Trample Triggers Combat Timer
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Taking trample damage starts the combat timer for the trampled player."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Trample"
+    property: bTrampleDamageTriggersCombatTimerToGroupMembers=
+    label: Trample Combat Timer Applies to Group
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "When trample damage starts the combat timer, it also starts for the trampled player's group members."
+    section: "[/Script/PathOfTitans.IGameSession]"

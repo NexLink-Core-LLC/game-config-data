@@ -208,3 +208,141 @@ settings:
     default: true
     helpText: Specifies whether quests will automatically fail when a player dies.
     section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableWaterRestoreQuests=
+    label: Enable Water Restore Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask players to restore water sources."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableWaystoneQuests=
+    label: Enable Waystone Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask players to restore waystones."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableDeliverQuests=
+    label: Enable Deliver Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask players to carry items to a location."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableGroupMeetQuests=
+    label: Enable Group Meet Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask group members to meet up at a location."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableExploreQuests=
+    label: Enable Explore Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask players to explore points of interest."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Types"
+    property: bEnableHuntingQuests=
+    label: Enable Hunting Quests
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Allows quests that ask players to hunt creatures."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Cleanup"
+    property: bOverrideQuestContributionCleanup=
+    label: Override Quest Contribution Cleanup
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Turns on the custom `QuestContributionCleanup` value below. If off, the game default is used."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Cleanup"
+    property: QuestContributionCleanup=
+    label: Quest Contribution Cleanup
+    type: number
+    min: 1
+    max: 1200
+    step: 1
+    repeatable: false
+    default: 600
+    helpText: "Time (in seconds) a player's progress on a shared quest is kept after they stop taking part."
+    section: "[/Script/PathOfTitans.IGameSession]"
+    dependsOn: bOverrideQuestContributionCleanup=
+  -
+    subheader: "Quest Cleanup"
+    property: bOverrideGroupQuestCleanup=
+    label: Override Group Quest Cleanup
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Turns on the custom `GroupQuestCleanup` value below. If off, the game default is used."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Quest Cleanup"
+    property: GroupQuestCleanup=
+    label: Group Quest Cleanup
+    type: number
+    min: 1
+    max: 600
+    step: 1
+    repeatable: false
+    default: 300
+    helpText: "Time (in seconds) before a group quest is removed after the group breaks up."
+    section: "[/Script/PathOfTitans.IGameSession]"
+    dependsOn: bOverrideGroupQuestCleanup=
+  -
+    subheader: "Rewards"
+    property: bEnableMaxUnclaimedRewards=
+    label: Limit Unclaimed Rewards
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Caps how many finished quest rewards a player can leave unclaimed."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Rewards"
+    property: MaxUnclaimedRewards=
+    label: Max Unclaimed Rewards
+    type: number
+    min: 1
+    max: 25
+    step: 1
+    repeatable: false
+    default: 10
+    helpText: "The most finished quest rewards a player can hold before claiming them."
+    section: "[/Script/PathOfTitans.IGameSession]"
+    dependsOn: bEnableMaxUnclaimedRewards=
+  -
+    subheader: "Rewards"
+    property: bLoseUnclaimedQuestsOnDeath=
+    label: Lose Unclaimed Quests On Death
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Specifies whether finished but unclaimed quest rewards are lost when a player dies."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Rewards"
+    property: bPOIDiscoveryRewards=
+    label: POI Discovery Rewards
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Gives players a reward the first time they discover a point of interest."
+    section: "[/Script/PathOfTitans.IGameSession]"

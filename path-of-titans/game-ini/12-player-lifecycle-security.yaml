@@ -160,4 +160,21 @@ settings:
     helpText: Sets the threshold for speedhack detection. Higher values may result
       in more false positives.
     section: "[/Script/PathOfTitans.IGameSession]"
-  
+  -
+    subheader: "Emotes"
+    property: bEmoteCaptureClearOnDeath=
+    label: Clear Emote Capture On Death
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: "Clears a player's captured emotes when they die."
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "Emotes"
+    property: bEmoteCaptureClearOnSafeLogout=
+    label: Clear Emote Capture On Safe Logout
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Clears a player's captured emotes when they log out safely."
+    section: "[/Script/PathOfTitans.IGameSession]"

@@ -84,3 +84,12 @@ settings:
     default: true
     helpText: Enables or disables whisper chat for players on the server.
     section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: ""
+    property: bVocalCallCooldownEnabled=
+    label: Vocal Call Cooldown
+    type: checkbox
+    repeatable: false
+    default: false
+    helpText: "Adds a cooldown between vocal calls to limit call spam."
+    section: "[/Script/PathOfTitans.IGameSession]"
