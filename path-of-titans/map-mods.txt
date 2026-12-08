@@ -79,3 +79,6 @@ UGC_M_VJKEMJ8ER3_SK
 
 #The Preserve
 UGC_M_YJ024RME58_SK
+
+#PDC Stories: The Village Scene
+UGC_M_W6108QZ7MD_SK
