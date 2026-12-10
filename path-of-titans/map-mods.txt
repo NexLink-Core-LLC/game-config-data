@@ -1,6 +1,11 @@
 # Map Mods - one SKU per line
 # These mods appear in the ServerMap dropdown instead of the regular Mods tab
 # Lines starting with # are comments and are ignored
+#
+# The dropdown writes the mod's mount (from Alderon's mod listing) as
+# ServerMap. If the map loads under a different name, put it after the SKU:
+#   UGC_M_XXXXXXXXXX_SK=MapName
+# Letters, digits, _ . - only; anything else is ignored and the mount is used.
 
 #ArazoaAquatica
 UGC_M_Y250G15EVZ_SK
@@ -81,4 +86,4 @@ UGC_M_VJKEMJ8ER3_SK
 UGC_M_YJ024RME58_SK
 
 #PDC Stories: The Village Scene
-UGC_M_W6108QZ7MD_SK
+UGC_M_W6108QZ7MD_SK=PDCSTVS
