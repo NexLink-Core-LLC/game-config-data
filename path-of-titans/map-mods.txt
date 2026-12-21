@@ -87,3 +87,6 @@ UGC_M_YJ024RME58_SK
 
 #PDC Stories: The Village Scene
 UGC_M_W6108QZ7MD_SK=PDCSTVS
+
+#Paradox Gondwa
+UGC_M_D1EPJMGEXG_SK=Deimos_Island
