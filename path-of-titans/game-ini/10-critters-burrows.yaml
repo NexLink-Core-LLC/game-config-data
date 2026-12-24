@@ -97,3 +97,53 @@ settings:
     helpText: A multiplier that affects the density of critters in the game world.
       Higher values result in more critters spawning.
     section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "AI Dinosaurs"
+    property: bServerDinoAI=
+    label: Enable AI Dinosaurs
+    type: checkbox
+    repeatable: false
+    default: true
+    helpText: If `enabled`, AI-controlled dinosaurs will spawn in the game world.
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "AI Dinosaurs"
+    property: ServerMaxDinoAI=
+    label: Max AI Dinosaurs
+    type: number
+    repeatable: false
+    default: 64
+    min: 0
+    max: 200
+    step: 1
+    helpText: Sets the maximum number of AI dinosaurs that can exist in the game
+      world at any given time. The game allows up to `200`.
+    dependsOn: bServerDinoAI
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "AI Dinosaurs"
+    # The game takes one "+AllowedDinoAI=Name" line per dinosaur; the "+" is part
+    # of the key. When Alderon adds AI for another dinosaur, add it to "options".
+    property: "+AllowedDinoAI="
+    label: Allowed AI Dinosaurs
+    type: string-list
+    repeatable: true
+    default: ""
+    fullWidth: true
+    helpText: The dinosaurs that may spawn as AI. Pick from the list, which holds
+      every dinosaur the game currently has AI for. If the game adds one that is
+      not listed yet, type its name and press Enter.
+    options:
+      - Albertaceratops
+      - Alioramus
+      - Allosaurus
+      - Camptosaurus
+      - Ceratosaurus
+      - Concavenator
+      - Deinonychus
+      - Latenivenatrix
+      - Pachycephalosaurus
+      - Struthiomimus
+      - Tyrannosaurus
+    dependsOn: bServerDinoAI
+    section: "[/Script/PathOfTitans.IGameSession]"
