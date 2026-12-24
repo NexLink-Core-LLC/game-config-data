@@ -55,7 +55,7 @@
 #              Example: Disabled waystone tags, VPN-exempt Alderon IDs
 #
 # ─────────────────────────────────────────────
-name: Critters # Critters & Burrows Burrows
+name: AI Dinos & Critters
 settings:
   -
     subheader: ""
@@ -117,7 +117,7 @@ settings:
     max: 200
     step: 1
     helpText: Sets the maximum number of AI dinosaurs that can exist in the game
-      world at any given time. The game allows up to `200`.
+      world at any given time.
     dependsOn: bServerDinoAI
     section: "[/Script/PathOfTitans.IGameSession]"
   -
