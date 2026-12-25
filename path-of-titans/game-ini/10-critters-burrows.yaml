@@ -122,6 +122,19 @@ settings:
     section: "[/Script/PathOfTitans.IGameSession]"
   -
     subheader: "AI Dinosaurs"
+    property: ServerDinoAIDensityMultiplier=
+    label: AI Dinosaur Density Multiplier
+    type: number
+    repeatable: false
+    default: 0.25
+    min: 0
+    step: 0.05
+    helpText: A multiplier that affects the density of AI dinosaurs in the game
+      world. Higher values result in more AI dinosaurs spawning.
+    dependsOn: bServerDinoAI
+    section: "[/Script/PathOfTitans.IGameSession]"
+  -
+    subheader: "AI Dinosaurs"
     # The game takes one "+AllowedDinoAI=Name" line per dinosaur; the "+" is part
     # of the key. When Alderon adds AI for another dinosaur, add it to "options".
     property: "AllowedDinoAI="
