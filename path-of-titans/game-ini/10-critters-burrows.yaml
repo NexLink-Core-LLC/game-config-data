@@ -112,7 +112,7 @@ settings:
     label: Max AI Dinosaurs
     type: number
     repeatable: false
-    default: 64
+    default: 32
     min: 0
     max: 200
     step: 1
