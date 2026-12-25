@@ -103,7 +103,7 @@ settings:
     label: Enable AI Dinosaurs
     type: checkbox
     repeatable: false
-    default: true
+    default: false
     helpText: If `enabled`, AI-controlled dinosaurs will spawn in the game world.
     section: "[/Script/PathOfTitans.IGameSession]"
   -
