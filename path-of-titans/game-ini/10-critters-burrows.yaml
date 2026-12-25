@@ -128,7 +128,7 @@ settings:
     repeatable: false
     default: 0.25
     min: 0
-    step: 0.05
+    step: 0.01
     helpText: A multiplier that affects the density of AI dinosaurs in the game
       world. Higher values result in more AI dinosaurs spawning.
     dependsOn: bServerDinoAI
