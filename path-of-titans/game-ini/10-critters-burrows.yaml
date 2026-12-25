@@ -124,7 +124,7 @@ settings:
     subheader: "AI Dinosaurs"
     # The game takes one "+AllowedDinoAI=Name" line per dinosaur; the "+" is part
     # of the key. When Alderon adds AI for another dinosaur, add it to "options".
-    property: "+AllowedDinoAI="
+    property: "AllowedDinoAI="
     label: Allowed AI Dinosaurs
     type: string-list
     repeatable: true
